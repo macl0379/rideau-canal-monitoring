@@ -8,13 +8,14 @@
 ---
  
 ## Overview
-Brief description of the monitoring system
-Problem statement
-System objectives
+
+The Rideau Canal skating rink is one of the largest tourist attractions in Ottawa. The rink can see thousands of visitors a day and requires certainty when determining if the ice is suitable for skaters. To deal with this, the team tasked with maintaining the skating rink have installed three sensors. The sensors are located in three positions along the canal at the NAC, the Fifth Avenue bridge and at Dows Lake. These sensors send infortmation about air temperature, surface temperature, accumulated snow and ice depth. These readings are continually proccessed and sent out.
+
+The team requires an easily navigated UI that shows the most up to date readings as well as trends over the past hour and historical data. This project aims to provide proof of concept for the implementation of the sensors. This proof of concept contains three portions: a simulated sensor connected to an Azure IoT Hub, Azure Stream Analytics Job to proccess and publish the records to storage and, a dashboard to display the results.
 
 ## Demo Video
 
-🎥 [Watch Demo Video](https://youtu.be/Vi3K1WqrAyM)
+🎥 [Watch Demo Video](https://youtu.be/lAWWbAOqQnU)
 
 ---
 
