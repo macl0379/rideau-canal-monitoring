@@ -12,12 +12,24 @@ Brief description of the monitoring system
 Problem statement
 System objectives
 
-### [Repository Links & Video Demonstration]()
+## Demo Video
+
+🎥 [Watch Demo Video](https://youtu.be/Vi3K1WqrAyM)
+
+---
+
+## Repository Links
+
+- [Rideau Canal Sensor Simulation](https://github.com/macl0379/rideau-canal-sensor-simulation)
+- [Rideau Canal Dashboard](https://github.com/macl0379/rideau-canal-dashboard)
+
+---
 
 ## System Architecture
 
 ### System Diagram
 
+```mermaid
 flowchart TD
 
     subgraph SIM["Local Sensor Simulation - Python"]
@@ -58,6 +70,7 @@ flowchart TD
     I <-->|"/api/current<br/>/api/history<br/>/api/archive"| J
 
     J <-->|"HTTPS"| K
+```
 
 ### Data Flow
 
@@ -120,9 +133,9 @@ Provides a managed hosting environment for the Flask web application, making the
 
 ### Sample Outputs
 
-| Request | Example Response
-| --- | --- |
-| `/api/current` | 
+*Request:* `/api/current`
+
+*Output:*
 ```json
 {
   "locations": [
@@ -144,30 +157,7 @@ Provides a managed hosting environment for the Flask web application, making the
   ],
   "overallStatus": "Unsafe"
 }
-``` |
-| `http
-GET /api/history
-` | This is an example of one object included in the array that would be passed 
-```json
-[
-  {
-    "id": "dows-lake-2026-12-12T19:00:00Z",
-    "location": "dows-lake",
-    "timestamp": "2026-12-12T19:00:00Z",
-    "avgIceThickness": 34.12,
-    "minIceThickness": 32.15,
-    "maxIceThickness": 35.87,
-    "avgSurfaceTemperature": -4.52,
-    "minSurfaceTemperature": -5.87,
-    "maxSurfaceTemperature": -3.12,
-    "maxSnowAccumulation": 5.82,
-    "avgExternalTemperature": -6.23,
-    "readingCount": 30,
-    "safetyStatus": "Safe"
-  }
-]
 ```
-|
 
 ### Screenshots
 
